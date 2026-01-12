@@ -1,0 +1,7 @@
+{
+  "name": "Classroom Assistant - Alive Data Extractor",
+  "description": "An AI-powered tool to extract student attendance data from images, specifically filtering for 'Alive' status in the TA column and generating classroom inquiry messages.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
